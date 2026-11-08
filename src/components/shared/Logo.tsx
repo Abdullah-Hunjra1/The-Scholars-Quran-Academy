@@ -20,7 +20,7 @@ export function Logo({ className, isDark = false }: LogoProps) {
       href="/"
       aria-label={`${siteConfig.name} - Home`}
       className={cn(
-        "group inline-flex flex-col justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-700 rounded-sm py-1",
+        "group focus-visible:ring-gold-700 inline-flex flex-col justify-center rounded-xs py-1 focus-visible:ring-2 focus-visible:outline-hidden",
         className
       )}
     >
@@ -38,12 +38,12 @@ export function Logo({ className, isDark = false }: LogoProps) {
         </div>
       ) : (
         <div className="flex flex-col select-none">
-          <span className="font-sans text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.22em] text-gold-500 leading-none mb-1">
+          <span className="text-gold-500 mb-1 font-sans text-[10px] leading-none font-bold tracking-[0.22em] uppercase sm:text-[11px]">
             {siteConfig.shortName.toUpperCase()}
           </span>
           <span
             className={cn(
-              "font-serif text-lg sm:text-xl font-bold tracking-tight leading-none transition-colors",
+              "font-serif text-lg leading-none font-bold tracking-tight transition-colors sm:text-xl",
               isDark
                 ? "text-ivory-50 group-hover:text-gold-500"
                 : "text-ink-900 group-hover:text-gold-700"

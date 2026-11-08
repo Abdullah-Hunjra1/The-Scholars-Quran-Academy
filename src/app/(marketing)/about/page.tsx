@@ -22,22 +22,23 @@ export default function AboutPage() {
           description="Dedicated to authentic Quranic learning with focused one-on-one attention from qualified tutors."
         />
 
-        <div className="space-y-6 text-body text-text leading-relaxed">
+        <div className="text-body text-text space-y-6 leading-relaxed">
           <p>
-            Based in {siteConfig.contact.address.formatted}, {siteConfig.name} provides
-            structured, live one-on-one lessons for students around the world. Our teaching
-            method focuses on proper Tajweed pronunciation, consistent Quran recitation,
-            and building a lifelong connection with the Book of Allah.
+            Based in {siteConfig.contact.address.formatted}, {siteConfig.name}{" "}
+            provides structured, live one-on-one lessons for students around the
+            world. Our teaching method focuses on proper Tajweed pronunciation,
+            consistent Quran recitation, and building a lifelong connection with
+            the Book of Allah.
           </p>
 
-          <div className="p-6 bg-white border border-line rounded-card">
-            <h3 className="font-serif text-lg font-semibold text-ink-900 mb-2">
+          <div className="border-line rounded-card border bg-white p-6">
+            <h3 className="text-ink-900 mb-2 font-serif text-lg font-semibold">
               Faculty &amp; Leadership
             </h3>
             <p className="text-muted text-sm leading-relaxed">
               {siteConfig.founder.name} — {siteConfig.founder.role}
             </p>
-            <p className="text-muted text-sm mt-2 leading-relaxed">
+            <p className="text-muted mt-2 text-sm leading-relaxed">
               {siteConfig.founder.bio}
             </p>
           </div>

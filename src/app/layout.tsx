@@ -43,7 +43,7 @@ export default function RootLayout({
       lang="en"
       className={`${fraunces.variable} ${dmSans.variable} ${amiri.variable}`}
     >
-      <body className="min-h-screen bg-ivory-50 text-text font-sans antialiased selection:bg-gold-500 selection:text-ink-900">
+      <body className="bg-ivory-50 text-text selection:bg-gold-500 selection:text-ink-900 min-h-screen font-sans antialiased">
         <MotionProvider>{children}</MotionProvider>
       </body>
     </html>

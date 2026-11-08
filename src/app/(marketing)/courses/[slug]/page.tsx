@@ -47,18 +47,19 @@ export default async function CourseDetailPage({
   return (
     <Section tone="ivory">
       <Container className="max-w-3xl">
-        <span className="text-xs sm:text-sm font-sans font-bold uppercase tracking-[0.2em] text-gold-700 mb-2 block">
+        <span className="text-gold-700 mb-2 block font-sans text-xs font-bold tracking-[0.2em] uppercase sm:text-sm">
           Course Overview
         </span>
-        <h1 className="font-serif text-h1 text-ink-900 mb-6">{course.title}</h1>
+        <h1 className="text-h1 text-ink-900 mb-6 font-serif">{course.title}</h1>
         <p className="text-lead text-muted mb-8 leading-relaxed">
           {course.shortDescription}
         </p>
 
-        <div className="p-6 bg-ivory-100/70 border border-line rounded-card mb-8">
+        <div className="bg-ivory-100/70 border-line rounded-card mb-8 border p-6">
           <p className="text-body text-text">
-            Full syllabus and course schedule details will be introduced in Phase 3.
-            Sign up for a free 3-day trial to experience personalized live instruction.
+            Full syllabus and course schedule details will be introduced in
+            Phase 3. Sign up for a free 3-day trial to experience personalized
+            live instruction.
           </p>
         </div>
 

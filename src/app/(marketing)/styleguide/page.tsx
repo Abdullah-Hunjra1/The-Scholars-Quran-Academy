@@ -20,8 +20,20 @@ const COLOR_TOKENS = [
   { name: "ink-800", hex: "#172640", bg: "bg-ink-800", text: "text-white" },
   { name: "gold-500", hex: "#C8A24A", bg: "bg-gold-500", text: "text-ink-900" },
   { name: "gold-700", hex: "#8A6A1A", bg: "bg-gold-700", text: "text-white" },
-  { name: "ivory-50", hex: "#FAF6EC", bg: "bg-ivory-50", text: "text-ink-900", border: true },
-  { name: "ivory-100", hex: "#F3ECDA", bg: "bg-ivory-100", text: "text-ink-900", border: true },
+  {
+    name: "ivory-50",
+    hex: "#FAF6EC",
+    bg: "bg-ivory-50",
+    text: "text-ink-900",
+    border: true,
+  },
+  {
+    name: "ivory-100",
+    hex: "#F3ECDA",
+    bg: "bg-ivory-100",
+    text: "text-ink-900",
+    border: true,
+  },
   { name: "line", hex: "#E6DCC3", bg: "bg-line", text: "text-ink-900" },
   { name: "text", hex: "#1B2433", bg: "bg-text", text: "text-white" },
   { name: "muted", hex: "#5B6475", bg: "bg-muted", text: "text-white" },
@@ -47,17 +59,21 @@ export default function StyleguidePage() {
       {/* 2. Color Tokens */}
       <Section tone="sand">
         <Container>
-          <h3 className="font-serif text-h3 mb-6">1. Color Design Tokens</h3>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+          <h3 className="text-h3 mb-6 font-serif">1. Color Design Tokens</h3>
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
             {COLOR_TOKENS.map((token) => (
               <div
                 key={token.name}
-                className={`rounded-card p-4 shadow-subtle ${token.bg} ${token.text} ${
-                  token.border ? "border border-line" : ""
+                className={`rounded-card shadow-subtle p-4 ${token.bg} ${token.text} ${
+                  token.border ? "border-line border" : ""
                 }`}
               >
-                <div className="font-semibold text-sm font-sans">{token.name}</div>
-                <div className="text-xs opacity-80 font-mono mt-1">{token.hex}</div>
+                <div className="font-sans text-sm font-semibold">
+                  {token.name}
+                </div>
+                <div className="mt-1 font-mono text-xs opacity-80">
+                  {token.hex}
+                </div>
               </div>
             ))}
           </div>
@@ -67,64 +83,66 @@ export default function StyleguidePage() {
       {/* 3. Typography Scale */}
       <Section tone="ivory">
         <Container className="space-y-8">
-          <h3 className="font-serif text-h3">2. Typography Scale</h3>
+          <h3 className="text-h3 font-serif">2. Typography Scale</h3>
 
-          <div className="border border-line rounded-card p-6 bg-white space-y-6">
+          <div className="border-line rounded-card space-y-6 border bg-white p-6">
             <div>
-              <span className="text-xs font-mono text-muted uppercase">
+              <span className="text-muted font-mono text-xs uppercase">
                 H1 Fluid (36px to 56px, Fraunces)
               </span>
-              <h1 className="font-serif text-h1 mt-1">
+              <h1 className="text-h1 mt-1 font-serif">
                 The Scholars Quran Academy
               </h1>
             </div>
 
-            <div className="border-t border-line pt-4">
-              <span className="text-xs font-mono text-muted uppercase">
+            <div className="border-line border-t pt-4">
+              <span className="text-muted font-mono text-xs uppercase">
                 H2 Fluid (28px to 40px, Fraunces)
               </span>
-              <h2 className="font-serif text-h2 mt-1">
+              <h2 className="text-h2 mt-1 font-serif">
                 Structured Quran Recitation &amp; Tajweed
               </h2>
             </div>
 
-            <div className="border-t border-line pt-4">
-              <span className="text-xs font-mono text-muted uppercase">
+            <div className="border-line border-t pt-4">
+              <span className="text-muted font-mono text-xs uppercase">
                 H3 (20px to 24px, Fraunces)
               </span>
-              <h3 className="font-serif text-h3 mt-1">
+              <h3 className="text-h3 mt-1 font-serif">
                 One-to-One Interactive Mentorship
               </h3>
             </div>
 
-            <div className="border-t border-line pt-4">
-              <span className="text-xs font-mono text-muted uppercase">
+            <div className="border-line border-t pt-4">
+              <span className="text-muted font-mono text-xs uppercase">
                 Lead Paragraph (18px-20px, DM Sans)
               </span>
               <p className="text-lead text-muted mt-1 max-w-[65ch]">
-                Every student receives individual attention tailored to their learning speed,
-                ensuring proper pronunciation and deep spiritual appreciation.
+                Every student receives individual attention tailored to their
+                learning speed, ensuring proper pronunciation and deep spiritual
+                appreciation.
               </p>
             </div>
 
-            <div className="border-t border-line pt-4">
-              <span className="text-xs font-mono text-muted uppercase">
+            <div className="border-line border-t pt-4">
+              <span className="text-muted font-mono text-xs uppercase">
                 Body Text (16px, line-height 1.7, DM Sans)
               </span>
               <p className="text-body text-text mt-1 max-w-[70ch]">
-                Our curriculum progresses naturally from Noorani Qaida to full Quran reading,
-                incorporating phonetics, Tajweed rules, and foundational Islamic etiquette.
+                Our curriculum progresses naturally from Noorani Qaida to full
+                Quran reading, incorporating phonetics, Tajweed rules, and
+                foundational Islamic etiquette.
               </p>
             </div>
 
-            <div className="border-t border-line pt-4">
-              <span className="text-xs font-mono text-muted uppercase">
+            <div className="border-line border-t pt-4">
+              <span className="text-muted font-mono text-xs uppercase">
                 Arabic Text (Amiri, dir=rtl)
               </span>
               <p
                 lang="ar"
                 dir="rtl"
-                className="font-arabic text-2xl text-ink-900 mt-2 text-right"
+                className="font-arabic text-ink-900 mt-2 text-right text-2xl"
               >
                 بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
               </p>
@@ -136,7 +154,9 @@ export default function StyleguidePage() {
       {/* 4. Button Variants */}
       <Section tone="sand">
         <Container>
-          <h3 className="font-serif text-h3 mb-6">3. Button Primitives &amp; Variants</h3>
+          <h3 className="text-h3 mb-6 font-serif">
+            3. Button Primitives &amp; Variants
+          </h3>
           <div className="flex flex-wrap items-center gap-4">
             <Button variant="primary" size="md">
               Primary Button (md)
@@ -147,13 +167,11 @@ export default function StyleguidePage() {
             <Button variant="outline" size="md">
               Outline Button
             </Button>
-            <Button variant="link">
-              Text Link with Arrow
-            </Button>
+            <Button variant="link">Text Link with Arrow</Button>
           </div>
 
-          <div className="mt-8 bg-ink-900 p-6 rounded-card flex flex-wrap items-center gap-4">
-            <span className="text-xs font-mono text-gold-500 uppercase w-full">
+          <div className="bg-ink-900 rounded-card mt-8 flex flex-wrap items-center gap-4 p-6">
+            <span className="text-gold-500 w-full font-mono text-xs uppercase">
               On Dark Background (ink-900):
             </span>
             <Button variant="gold" size="md">
@@ -168,7 +186,10 @@ export default function StyleguidePage() {
 
       {/* 5. Geometric Pattern & Reveal Component */}
       <Section tone="ink">
-        <GeometricPattern className="text-gold-500/10" patternId="styleguide-pattern" />
+        <GeometricPattern
+          className="text-gold-500/10"
+          patternId="styleguide-pattern"
+        />
         <Container className="relative z-10 text-center">
           <Reveal>
             <SectionHeading

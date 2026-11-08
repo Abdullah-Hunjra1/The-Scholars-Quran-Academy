@@ -16,13 +16,17 @@ export function buildMetadata({
   noIndex = false,
   image = "/brand/og-image.png",
 }: MetadataProps = {}): Metadata {
-  const url = path ? `${siteConfig.url}${path.startsWith("/") ? path : `/${path}`}` : siteConfig.url;
+  const url = path
+    ? `${siteConfig.url}${path.startsWith("/") ? path : `/${path}`}`
+    : siteConfig.url;
   const isIndexed = siteConfig.allowIndexing && !noIndex;
 
   const pageTitle = title ? `${title} | ${siteConfig.name}` : siteConfig.name;
 
   return {
-    title: title ? title : { default: siteConfig.name, template: `%s | ${siteConfig.name}` },
+    title: title
+      ? title
+      : { default: siteConfig.name, template: `%s | ${siteConfig.name}` },
     description,
     metadataBase: new URL(siteConfig.url),
     alternates: {

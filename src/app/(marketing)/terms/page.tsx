@@ -14,19 +14,23 @@ export default function TermsPage() {
   return (
     <Section tone="ivory">
       <Container className="max-w-3xl">
-        <h1 className="font-serif text-h2 text-ink-900 mb-6">Terms of Service</h1>
-        <div className="space-y-4 text-body text-text leading-relaxed">
+        <h1 className="text-h2 text-ink-900 mb-6 font-serif">
+          Terms of Service
+        </h1>
+        <div className="text-body text-text space-y-4 leading-relaxed">
           <p>
-            Welcome to {siteConfig.name}. By accessing our website or enrolling in our
-            online Quran and Arabic tutoring programs, you agree to comply with our
-            guidelines and code of conduct.
+            Welcome to {siteConfig.name}. By accessing our website or enrolling
+            in our online Quran and Arabic tutoring programs, you agree to
+            comply with our guidelines and code of conduct.
           </p>
           <p>
-            Classes are scheduled mutually between tutor and student. Attendance,
-            punctuality, and respectful conduct are required to maintain enrollment.
+            Classes are scheduled mutually between tutor and student.
+            Attendance, punctuality, and respectful conduct are required to
+            maintain enrollment.
           </p>
-          <p className="text-sm text-muted">
-            Last updated: November 2026. Full terms will be finalized in Phase 5.
+          <p className="text-muted text-sm">
+            Last updated: November 2026. Full terms will be finalized in Phase
+            5.
           </p>
         </div>
       </Container>

@@ -27,7 +27,7 @@ export function SectionHeading({
   return (
     <div
       className={cn(
-        "flex flex-col max-w-3xl mb-10 md:mb-14",
+        "mb-10 flex max-w-3xl flex-col md:mb-14",
         alignmentClasses[align],
         className
       )}
@@ -36,7 +36,7 @@ export function SectionHeading({
       {eyebrow && (
         <span
           className={cn(
-            "text-xs sm:text-sm font-sans font-bold uppercase tracking-[0.18em] mb-2.5",
+            "mb-2.5 font-sans text-xs font-bold tracking-[0.18em] uppercase sm:text-sm",
             isDark ? "text-gold-500" : "text-gold-700"
           )}
         >
@@ -45,7 +45,7 @@ export function SectionHeading({
       )}
       <h2
         className={cn(
-          "font-serif text-h2 font-semibold tracking-tight",
+          "text-h2 font-serif font-semibold tracking-tight",
           isDark ? "text-ivory-50" : "text-ink-900"
         )}
       >
@@ -54,7 +54,7 @@ export function SectionHeading({
       {description && (
         <p
           className={cn(
-            "mt-3 sm:mt-4 text-lead leading-relaxed font-sans max-w-[65ch]",
+            "text-lead mt-3 max-w-[65ch] font-sans leading-relaxed sm:mt-4",
             isDark ? "text-ivory-100/80" : "text-muted"
           )}
         >

@@ -23,34 +23,36 @@ export default function FaqPage() {
         />
 
         <div className="space-y-4">
-          <div className="p-6 bg-white border border-line rounded-card">
-            <h3 className="font-serif text-lg font-semibold text-ink-900 mb-2">
+          <div className="border-line rounded-card border bg-white p-6">
+            <h3 className="text-ink-900 mb-2 font-serif text-lg font-semibold">
               How does the 3-day free trial work?
             </h3>
-            <p className="text-sm text-muted leading-relaxed">
-              You receive three full 1-on-1 sessions at no cost. During these sessions,
-              the tutor assesses the student, introduces our curriculum, and determines
-              the ideal pace.
+            <p className="text-muted text-sm leading-relaxed">
+              You receive three full 1-on-1 sessions at no cost. During these
+              sessions, the tutor assesses the student, introduces our
+              curriculum, and determines the ideal pace.
             </p>
           </div>
 
-          <div className="p-6 bg-white border border-line rounded-card">
-            <h3 className="font-serif text-lg font-semibold text-ink-900 mb-2">
+          <div className="border-line rounded-card border bg-white p-6">
+            <h3 className="text-ink-900 mb-2 font-serif text-lg font-semibold">
               Are classes conducted one-on-one?
             </h3>
-            <p className="text-sm text-muted leading-relaxed">
-              Yes, all our regular classes are strictly private one-on-one sessions to
-              ensure maximum attention and focused Tajweed correction.
+            <p className="text-muted text-sm leading-relaxed">
+              Yes, all our regular classes are strictly private one-on-one
+              sessions to ensure maximum attention and focused Tajweed
+              correction.
             </p>
           </div>
 
-          <div className="p-6 bg-white border border-line rounded-card">
-            <h3 className="font-serif text-lg font-semibold text-ink-900 mb-2">
+          <div className="border-line rounded-card border bg-white p-6">
+            <h3 className="text-ink-900 mb-2 font-serif text-lg font-semibold">
               Why is there no public pricing page?
             </h3>
-            <p className="text-sm text-muted leading-relaxed">
-              Class schedules and days per week vary depending on individual requirements.
-              Customized fee options are discussed directly during your free trial.
+            <p className="text-muted text-sm leading-relaxed">
+              Class schedules and days per week vary depending on individual
+              requirements. Customized fee options are discussed directly during
+              your free trial.
             </p>
           </div>
         </div>

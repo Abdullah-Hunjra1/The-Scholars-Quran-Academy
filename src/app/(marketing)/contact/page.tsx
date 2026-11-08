@@ -26,39 +26,40 @@ export default function ContactPage() {
           description="Have questions regarding courses, scheduling, or trials? Reach out directly."
         />
 
-        <div className="space-y-6 bg-white border border-line rounded-card p-8">
+        <div className="border-line rounded-card space-y-6 border bg-white p-8">
           <div>
-            <h3 className="font-serif text-lg font-semibold text-ink-900 mb-1">
+            <h3 className="text-ink-900 mb-1 font-serif text-lg font-semibold">
               WhatsApp (Instant Response)
             </h3>
             <a
               href={waUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-whatsapp font-medium hover:underline text-base"
+              className="text-whatsapp text-base font-medium hover:underline"
             >
               {siteConfig.contact.whatsapp.display}
             </a>
           </div>
 
-          <div className="border-t border-line pt-4">
-            <h3 className="font-serif text-lg font-semibold text-ink-900 mb-1">
+          <div className="border-line border-t pt-4">
+            <h3 className="text-ink-900 mb-1 font-serif text-lg font-semibold">
               Email
             </h3>
             <a
               href={`mailto:${siteConfig.contact.email}`}
-              className="text-text hover:text-gold-700 transition-colors text-base"
+              className="text-text hover:text-gold-700 text-base transition-colors"
             >
               {siteConfig.contact.email}
             </a>
           </div>
 
-          <div className="border-t border-line pt-4">
-            <h3 className="font-serif text-lg font-semibold text-ink-900 mb-1">
+          <div className="border-line border-t pt-4">
+            <h3 className="text-ink-900 mb-1 font-serif text-lg font-semibold">
               Academy Location
             </h3>
             <p className="text-muted text-sm">
-              {siteConfig.contact.address.formatted} ({siteConfig.contact.address.scope})
+              {siteConfig.contact.address.formatted} (
+              {siteConfig.contact.address.scope})
             </p>
           </div>
         </div>

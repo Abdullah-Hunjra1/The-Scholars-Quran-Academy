@@ -9,10 +9,10 @@ export default function MarketingLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="relative flex min-h-screen flex-col bg-ivory-50 text-text">
+    <div className="bg-ivory-50 text-text relative flex min-h-screen flex-col">
       <SkipLink />
       <Navbar />
-      <main id="content" className="flex-1 focus:outline-none">
+      <main id="content" className="flex-1 focus:outline-hidden">
         {children}
       </main>
       <Footer />

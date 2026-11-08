@@ -28,11 +28,11 @@ export default function FreeTrialPage() {
           description="Experience personalized one-on-one Quran tuition before making any commitments. The free trial form will be integrated in Phase 4."
         />
 
-        <div className="p-8 bg-white border border-line rounded-card text-left space-y-4 mb-8">
-          <h3 className="font-serif text-lg font-semibold text-ink-900">
+        <div className="border-line rounded-card mb-8 space-y-4 border bg-white p-8 text-left">
+          <h3 className="text-ink-900 font-serif text-lg font-semibold">
             What Happens in the Free Trial?
           </h3>
-          <ul className="space-y-2 text-sm text-muted list-disc list-inside">
+          <ul className="text-muted list-inside list-disc space-y-2 text-sm">
             <li>Assessment of current Quran reading level</li>
             <li>Interactive live lesson with a qualified tutor</li>
             <li>Personalized curriculum recommendation</li>
@@ -40,7 +40,7 @@ export default function FreeTrialPage() {
           </ul>
         </div>
 
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
           <Button href={waUrl} external variant="gold" size="lg">
             Book via WhatsApp Now
           </Button>

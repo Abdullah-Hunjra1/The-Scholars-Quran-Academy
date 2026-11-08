@@ -4,7 +4,9 @@ import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 
 export function WhatsAppButton() {
-  const message = encodeURIComponent(siteConfig.contact.whatsapp.defaultMessage);
+  const message = encodeURIComponent(
+    siteConfig.contact.whatsapp.defaultMessage
+  );
   const waUrl = `https://wa.me/${siteConfig.contact.whatsapp.number}?text=${message}`;
 
   return (
@@ -15,15 +17,15 @@ export function WhatsAppButton() {
         rel="noopener noreferrer"
         aria-label="Chat with us on WhatsApp"
         className={cn(
-          "group fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-40",
-          "flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg",
+          "group fixed right-5 bottom-5 z-40 sm:right-6 sm:bottom-6",
+          "bg-whatsapp flex h-14 w-14 items-center justify-center rounded-full text-white shadow-lg",
           "transition-transform duration-200 hover:scale-105 active:scale-95",
-          "focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-whatsapp/40"
+          "focus-visible:ring-whatsapp/40 focus-visible:ring-4 focus-visible:outline-hidden"
         )}
       >
         {/* Soft pulse ring - disabled on prefers-reduced-motion */}
         <span
-          className="absolute inset-0 -z-10 rounded-full bg-whatsapp/40 motion-safe:animate-ping opacity-75 [animation-duration:3s]"
+          className="bg-whatsapp/40 absolute inset-0 -z-10 rounded-full opacity-75 [animation-duration:3s] motion-safe:animate-ping"
           aria-hidden="true"
         />
 
@@ -39,7 +41,7 @@ export function WhatsAppButton() {
         {/* Desktop Tooltip */}
         <span
           role="tooltip"
-          className="pointer-events-none absolute right-[calc(100%+12px)] top-1/2 -translate-y-1/2 whitespace-nowrap rounded-md bg-ink-900 px-3 py-1.5 text-xs font-medium text-ivory-50 opacity-0 shadow-md transition-opacity duration-200 group-hover:opacity-100 hidden sm:block"
+          className="bg-ink-900 text-ivory-50 pointer-events-none absolute top-1/2 right-[calc(100%+12px)] hidden -translate-y-1/2 rounded-md px-3 py-1.5 text-xs font-medium whitespace-nowrap opacity-0 shadow-md transition-opacity duration-200 group-hover:opacity-100 sm:block"
         >
           Chat on WhatsApp
         </span>

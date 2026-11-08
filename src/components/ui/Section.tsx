@@ -25,7 +25,7 @@ export function Section({
   return (
     <section
       className={cn(
-        "relative py-16 md:py-24 overflow-hidden",
+        "relative overflow-hidden py-16 md:py-24",
         toneClasses[tone],
         className
       )}
@@ -33,9 +33,7 @@ export function Section({
     >
       {hasPattern && (
         <GeometricPattern
-          className={cn(
-            tone === "ink" ? "text-gold-500/[0.04]" : "text-gold-700/[0.03]"
-          )}
+          className={cn(tone === "ink" ? "text-gold-500/4" : "text-gold-700/3")}
         />
       )}
       {children}

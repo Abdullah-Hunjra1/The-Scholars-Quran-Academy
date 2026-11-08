@@ -28,11 +28,11 @@ export function Navbar() {
   return (
     <header
       className={cn(
-        "sticky top-0 z-40 w-full bg-ivory-50 border-b border-line transition-shadow duration-300",
+        "bg-ivory-50 border-line sticky top-0 z-40 w-full border-b transition-shadow duration-300",
         scrolled && "shadow-nav"
       )}
     >
-      <Container className="flex h-16 md:h-[72px] items-center justify-between">
+      <Container className="flex h-16 items-center justify-between md:h-[72px]">
         {/* Left: Brand Logo / Wordmark */}
         <div className="flex items-center">
           <Logo />
@@ -40,7 +40,7 @@ export function Navbar() {
 
         {/* Center / Right: Desktop Navigation Links */}
         <nav
-          className="hidden md:flex items-center space-x-1 lg:space-x-2"
+          className="hidden items-center space-x-1 md:flex lg:space-x-2"
           aria-label="Main navigation"
         >
           {mainNavItems.map((item) => {
@@ -50,7 +50,7 @@ export function Navbar() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "relative px-3.5 py-2 text-[15px] font-medium transition-colors rounded-btn focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-700",
+                  "rounded-btn focus-visible:ring-gold-700 relative px-3.5 py-2 text-[15px] font-medium transition-colors focus-visible:ring-2 focus-visible:outline-hidden",
                   isActive
                     ? "text-gold-700 font-semibold"
                     : "text-ink-900 hover:text-gold-700 hover:bg-ivory-100/60"
@@ -59,7 +59,7 @@ export function Navbar() {
                 {item.title}
                 {isActive && (
                   <span
-                    className="absolute bottom-1 left-3.5 right-3.5 h-[2px] bg-gold-500 rounded-full"
+                    className="bg-gold-500 absolute right-3.5 bottom-1 left-3.5 h-[2px] rounded-full"
                     aria-hidden="true"
                   />
                 )}
