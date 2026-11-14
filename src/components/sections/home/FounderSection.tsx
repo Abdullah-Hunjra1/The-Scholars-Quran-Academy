@@ -19,7 +19,15 @@ function isFounderBioSet(bio: string): boolean {
 const FALLBACK_BIO =
   "Classes at The Scholars Quran Academy are taught personally by our founder, a Quran tutor who works with students one-to-one.";
 
-export function FounderSection() {
+export interface FounderSectionProps {
+  ctaHref?: string;
+  ctaText?: string;
+}
+
+export function FounderSection({
+  ctaHref = "/about",
+  ctaText = "More about the academy",
+}: FounderSectionProps = {}) {
   const { founder } = siteConfig;
 
   const displayName = isFounderNameSet(founder.name) ? founder.name : null;
@@ -88,8 +96,8 @@ export function FounderSection() {
                 {displayBio}
               </p>
               <div className="mt-8">
-                <Button href="/about" variant="link" showArrow>
-                  More about the academy
+                <Button href={ctaHref} variant="link" showArrow>
+                  {ctaText}
                 </Button>
               </div>
             </Reveal>

@@ -4,6 +4,8 @@ export interface FaqItem {
   answer: string;
   /** Show on the home page FAQ preview */
   featured: boolean;
+  /** Show on the free trial page FAQ section */
+  showOnTrialPage?: boolean;
 }
 
 export const faqsData: FaqItem[] = [
@@ -13,6 +15,7 @@ export const faqsData: FaqItem[] = [
     answer:
       "Yes. The 3-day trial costs nothing. At the end we talk about the right course and schedule, and you decide whether to continue.",
     featured: true,
+    showOnTrialPage: true,
   },
   {
     id: "cost",
@@ -20,6 +23,7 @@ export const faqsData: FaqItem[] = [
     answer:
       "Fees depend on the course, the student's level and how many classes per week. We discuss them with you personally during the free trial, so you can decide with the full picture.",
     featured: true,
+    showOnTrialPage: true,
   },
   {
     id: "who-can-join",
@@ -27,6 +31,7 @@ export const faqsData: FaqItem[] = [
     answer:
       "Children and adults, including complete beginners. If the student cannot yet read Arabic letters, we begin with Noorani Qaida.",
     featured: true,
+    showOnTrialPage: false,
   },
   {
     id: "requirements",
@@ -34,6 +39,7 @@ export const faqsData: FaqItem[] = [
     answer:
       "A phone, tablet or computer with a stable internet connection and a working microphone. A camera is helpful. We will tell you how to join when we confirm your time.",
     featured: true,
+    showOnTrialPage: true,
   },
   {
     id: "outside-pakistan",
@@ -41,6 +47,7 @@ export const faqsData: FaqItem[] = [
     answer:
       "Yes. We teach students worldwide, including the UK, USA, Canada, Australia and the Gulf. Give us your time zone when you book and we will suggest suitable times.",
     featured: true,
+    showOnTrialPage: false,
   },
   {
     id: "one-to-one",
@@ -48,5 +55,6 @@ export const faqsData: FaqItem[] = [
     answer:
       "Yes. Every lesson is a private session between one student and one teacher.",
     featured: false,
+    showOnTrialPage: false,
   },
 ];
