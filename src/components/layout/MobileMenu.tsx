@@ -7,6 +7,7 @@ import * as Dialog from "@radix-ui/react-dialog";
 import { Menu, X, ArrowRight, Phone } from "lucide-react";
 import { mainNavItems, headerCta } from "@/data/navigation";
 import { siteConfig } from "@/config/site";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { Logo } from "@/components/shared/Logo";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
@@ -22,9 +23,7 @@ export function MobileMenu() {
     setOpen(false);
   }
 
-  const waUrl = `https://wa.me/${siteConfig.contact.whatsapp.number}?text=${encodeURIComponent(
-    siteConfig.contact.whatsapp.defaultMessage
-  )}`;
+  const waUrl = getWhatsAppUrl();
 
   return (
     <Dialog.Root open={open} onOpenChange={setOpen}>

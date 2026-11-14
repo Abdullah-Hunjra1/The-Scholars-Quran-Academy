@@ -1,13 +1,10 @@
 "use client";
 
-import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 
 export function WhatsAppButton() {
-  const message = encodeURIComponent(
-    siteConfig.contact.whatsapp.defaultMessage
-  );
-  const waUrl = `https://wa.me/${siteConfig.contact.whatsapp.number}?text=${message}`;
+  const waUrl = getWhatsAppUrl();
 
   return (
     <aside aria-label="Quick contact via WhatsApp">

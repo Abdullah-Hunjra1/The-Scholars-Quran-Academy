@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { coursesData } from "@/data/courses";
 import { footerQuickLinks, legalLinks } from "@/data/navigation";
 import { Logo } from "@/components/shared/Logo";
@@ -9,9 +10,7 @@ import { Container } from "@/components/ui/Container";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
-  const waUrl = `https://wa.me/${siteConfig.contact.whatsapp.number}?text=${encodeURIComponent(
-    siteConfig.contact.whatsapp.defaultMessage
-  )}`;
+  const waUrl = getWhatsAppUrl();
 
   return (
     <footer className="bg-ink-900 text-ivory-50 border-ink-800 relative overflow-hidden border-t">

@@ -3,6 +3,7 @@ import { siteConfig } from "@/config/site";
 
 interface MetadataProps {
   title?: string;
+  absoluteTitle?: boolean;
   description?: string;
   path?: string;
   noIndex?: boolean;
@@ -11,6 +12,7 @@ interface MetadataProps {
 
 export function buildMetadata({
   title,
+  absoluteTitle = false,
   description = siteConfig.description,
   path = "",
   noIndex = false,
@@ -21,12 +23,20 @@ export function buildMetadata({
     : siteConfig.url;
   const isIndexed = siteConfig.allowIndexing && !noIndex;
 
-  const pageTitle = title ? `${title} | ${siteConfig.name}` : siteConfig.name;
+  const pageTitle = title
+    ? absoluteTitle
+      ? title
+      : `${title} | ${siteConfig.name}`
+    : siteConfig.name;
+
+  const resolvedTitle = title
+    ? absoluteTitle
+      ? { absolute: title }
+      : title
+    : { default: siteConfig.name, template: `%s | ${siteConfig.name}` };
 
   return {
-    title: title
-      ? title
-      : { default: siteConfig.name, template: `%s | ${siteConfig.name}` },
+    title: resolvedTitle,
     description,
     metadataBase: new URL(siteConfig.url),
     alternates: {
