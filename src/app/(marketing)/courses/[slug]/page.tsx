@@ -3,6 +3,7 @@ import { type Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { coursesData, courseSharedCopy } from "@/data/courses";
+import { siteConfig } from "@/config/site";
 import { buildMetadata } from "@/lib/seo";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { PageHero } from "@/components/shared/PageHero";
@@ -12,6 +13,7 @@ import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { Accordion } from "@/components/ui/Accordion";
 import { Reveal } from "@/components/shared/Reveal";
+import { JsonLd } from "@/components/shared/JsonLd";
 import { FinalCta } from "@/components/sections/home/FinalCta";
 
 interface CoursePageProps {
@@ -67,11 +69,32 @@ export default async function CourseDetailPage({ params }: CoursePageProps) {
   const breadcrumbItems = [
     { label: "Home", href: "/" },
     { label: "Courses", href: "/courses" },
-    { label: course.title },
+    { label: course.title, href: `/courses/${course.slug}` },
   ];
+
+  const baseUrl = siteConfig.url.replace(/\/$/, "");
+  const courseUrl = `${baseUrl}/courses/${course.slug}`;
+
+  const courseJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    name: course.title,
+    description: course.intro,
+    url: courseUrl,
+    provider: {
+      "@type": "EducationalOrganization",
+      name: siteConfig.name,
+      url: baseUrl,
+    },
+    hasCourseInstance: {
+      "@type": "CourseInstance",
+      courseMode: "online",
+    },
+  };
 
   return (
     <>
+      <JsonLd data={courseJsonLd} />
       {/* ── 1. Page Hero (sand tone for variety) ── */}
       <PageHero
         tone="sand"
