@@ -6,6 +6,7 @@ Place production brand assets in this folder. The application automatically dete
 
 1. **`logo.png`**
    - **Path:** `public/brand/logo.png`
+   - **Status:** Installed (academy emblem with transparent background).
    - **Recommended Dimensions:** At least `512x128px` (or transparent vector export at `4:1` or `3:1` aspect ratio, 300 DPI).
    - **Format:** Transparent PNG or SVG.
    - **Note:** If absent, the site automatically renders an elegant typographic wordmark ("THE SCHOLARS" / "Quran Academy").
