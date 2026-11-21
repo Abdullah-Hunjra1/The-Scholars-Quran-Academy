@@ -6,19 +6,6 @@ import { GeometricPattern } from "@/components/shared/GeometricPattern";
 import { Reveal } from "@/components/shared/Reveal";
 import { siteConfig } from "@/config/site";
 
-/** Returns true only when the founder name is confirmed real content (not a TODO marker). */
-function isFounderNameSet(name: string): boolean {
-  return Boolean(name) && !name.startsWith("TODO");
-}
-
-/** Returns true only when the bio is confirmed real content (not a TODO marker). */
-function isFounderBioSet(bio: string): boolean {
-  return Boolean(bio) && !bio.startsWith("TODO");
-}
-
-const FALLBACK_BIO =
-  "Classes at The Scholars Quran Academy are taught personally by our founder, a Quran tutor who works with students one-to-one.";
-
 export interface FounderSectionProps {
   ctaHref?: string;
   ctaText?: string;
@@ -28,11 +15,18 @@ export function FounderSection({
   ctaHref = "/about",
   ctaText = "More about the academy",
 }: FounderSectionProps = {}) {
-  const { founder } = siteConfig;
+  const { founder, confirmations } = siteConfig;
 
-  const displayName = isFounderNameSet(founder.name) ? founder.name : null;
-  const displayBio = isFounderBioSet(founder.bio) ? founder.bio : FALLBACK_BIO;
-  const heading = displayName ? `Meet ${displayName}` : "Taught by our founder";
+  const hasPhoto = Boolean(founder.photo);
+  const showQualification =
+    "founderQualifications" in confirmations &&
+    (confirmations as Record<string, unknown>).founderQualifications === true &&
+    "qualification" in founder &&
+    Boolean((founder as Record<string, unknown>).qualification);
+
+  const qualification = showQualification
+    ? (founder as Record<string, unknown>).qualification as string
+    : null;
 
   return (
     <Section
@@ -45,19 +39,21 @@ export function FounderSection({
           {/* ── Portrait panel ── */}
           <Reveal direction="right">
             <div className="mx-auto w-full max-w-xs md:mx-0">
-              {founder.photo ? (
-                <div className="relative overflow-hidden rounded-card border border-line">
+              {hasPhoto ? (
+                /* Gold hairline frame */
+                <div className="relative overflow-hidden rounded-card border border-gold-500/40 shadow-sm">
                   <Image
-                    src={founder.photo}
-                    alt={displayName ?? "Academy founder"}
+                    src={founder.photo!}
+                    alt="Hafiz Okasha Saif, founder of The Scholars Quran Academy"
                     width={400}
                     height={480}
-                    className="w-full object-cover"
+                    className="w-full object-cover object-top"
                     sizes="(max-width: 768px) 90vw, 320px"
+                    priority
                   />
                 </div>
               ) : (
-                /* Placeholder panel — no text, no fake face */
+                /* Placeholder panel – no text, no fake face */
                 <div className="relative flex aspect-[5/6] items-center justify-center overflow-hidden rounded-card border border-line bg-ivory-100">
                   <GeometricPattern
                     className="text-gold-500/[0.12]"
@@ -90,10 +86,15 @@ export function FounderSection({
                 id="founder-heading"
                 className="text-h2 font-serif font-semibold tracking-tight text-ink-900"
               >
-                {heading}
+                Meet {founder.name}
               </h2>
+              {qualification && (
+                <p className="mt-1.5 font-sans text-sm font-medium text-gold-700">
+                  {qualification}
+                </p>
+              )}
               <p className="mt-5 max-w-[55ch] font-sans text-base leading-relaxed text-muted">
-                {displayBio}
+                {founder.bio}
               </p>
               <div className="mt-8">
                 <Button href={ctaHref} variant="link" showArrow>

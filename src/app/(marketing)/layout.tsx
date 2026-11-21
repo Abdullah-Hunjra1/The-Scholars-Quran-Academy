@@ -30,6 +30,7 @@ export default function MarketingLayout({
       addressCountry: "PK",
     },
     areaServed: "Worldwide",
+    founder: { "@type": "Person", name: "Hafiz Okasha Saif" },
     ...(socials.length > 0 ? { sameAs: socials } : {}),
     ...(siteConfig.hasBrandLogo
       ? { logo: `${siteConfig.url}/brand/logo.png` }

@@ -24,13 +24,11 @@ export const siteConfig = {
   },
 
   socials: {
-    instagram: "https://www.instagram.com/scholarsquranacademy",
-    // TODO(content): Add official Facebook URL once confirmed by client.
-    facebook: null as string | null,
+    instagram: "https://www.instagram.com/thescholarsquranacademy",
+    facebook: "https://www.facebook.com/thescholarsquranacademy" as string | null,
   },
 
-  // TODO(content): Set hasBrandLogo to true when public/brand/logo.png is placed
-  hasBrandLogo: false,
+  hasBrandLogo: true,
 
   trial: {
     duration: "3 days",
@@ -38,24 +36,23 @@ export const siteConfig = {
     description: "3 days, free",
   },
 
-  // TODO(content): Replace founder details and photo when owner provides official profile
   founder: {
-    name: "TODO(content): Founder & Head Tutor",
+    name: "Hafiz Okasha Saif",
     role: "Founder & Lead Quran Instructor",
-    bio: "TODO(content): Experienced Quran and Arabic tutor dedicated to personalized one-on-one Islamic education.",
-    photo: null as string | null, // Expected at /brand/founder.jpg
-    // TODO(confirm): Confirm founder formal Islamic qualifications and certifications
-    qualifications: "TODO(confirm): Certified in Tajweed and Islamic Studies",
+    bio: "Hafiz Okasha Saif is the founder of The Scholars Quran Academy and a Quran tutor who teaches students one-to-one.",
+    photo: "/brand/founder.jpg" as string | null,
+    qualification: "M.Phil Islamic Studies, Punjab University",
   },
 
   // Items awaiting official confirmation from the academy owner
   confirmations: {
     // TODO(confirm): Confirm male and female tutors are both available
-    maleAndFemaleTutors: true,
+    maleAndFemaleTutors: false,
     // TODO(confirm): Confirm teaching languages supported
-    teachingLanguages: ["English", "Urdu", "Arabic"] as const,
+    teachingLanguages: false,
     // TODO(confirm): Confirm academy operating and class schedule hours
-    workingHours: "24/7 flexible scheduling across global timezones",
+    workingHours: false,
+    founderQualifications: true,
   },
 } as const;
 

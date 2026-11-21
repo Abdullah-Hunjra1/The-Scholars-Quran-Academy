@@ -23,5 +23,6 @@ Place production brand assets in this folder. The application automatically dete
 
 4. **`founder.jpg`**
    - **Path:** `public/brand/founder.jpg`
+   - **Status:** Installed (Hafiz Okasha Saif portrait).
    - **Recommended Dimensions:** `800x800px` (or 4:5 portrait: `800x1000px`).
    - **Format:** High-resolution JPG or WebP.
