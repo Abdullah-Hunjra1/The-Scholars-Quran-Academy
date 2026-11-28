@@ -4,26 +4,45 @@ A modern, responsive website for **The Scholars Quran Academy**, an online acade
 
 Designed to showcase courses, build trust, and make free trial booking simple through online forms, WhatsApp, and email.
 
-**Live Website:** [the-scholars-quran-academy.vercel.app](https://the-scholars-quran-academy.vercel.app/)
+**Live Website:** [The Scholars Quran Academy](https://the-scholars-quran-academy.vercel.app/)
 
 ---
 
 ## Screenshots
 
 ### Homepage
+
 <img src="https://github.com/user-attachments/assets/d79f2674-8a26-4a2c-8a97-31fd71038493" width="100%" alt="Homepage" />
 
-### Courses
-<img src="https://github.com/user-attachments/assets/5edbe3a8-b74d-4bae-b282-497c0e5f14c2" width="100%" alt="Courses" />
+### Courses & Course Details
 
-### Course Details
-<img src="https://github.com/user-attachments/assets/f7105b30-f182-44a4-b65f-48f85dd51799" width="100%" alt="Course Details" />
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/5edbe3a8-b74d-4bae-b282-497c0e5f14c2" width="100%" alt="Courses" />
+    <p align="center"><b>Courses</b></p>
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/f7105b30-f182-44a4-b65f-48f85dd51799" width="100%" alt="Course Details" />
+      <p align="center"><b>Course Details</b></p>
+    </td>
+  </tr>
+</table>
 
-### Free Trial
-<img src="https://github.com/user-attachments/assets/3d80ad96-5038-4fc2-aeaf-b6aee85af392" width="100%" alt="Free Trial" />
+### Free Trial & Contact
 
-### Contact
-<img src="https://github.com/user-attachments/assets/8ee137d8-5b58-4efd-a74b-1a2ae0b9e738" width="100%" alt="Contact" />
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/3d80ad96-5038-4fc2-aeaf-b6aee85af392" width="100%" alt="Free Trial" />
+      <p align="center"><b>Free Trial</b></p>
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/8ee137d8-5b58-4efd-a74b-1a2ae0b9e738" width="100%" alt="Contact" />
+      <p align="center"><b>Contact</b></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -68,7 +87,7 @@ npm install
 # Create environment file
 cp .env.example .env.local
 
-# Start development server
+# Start local development server
 npm run dev
 ```
 
@@ -88,7 +107,9 @@ MAIL_FROM=
 MAIL_TO=
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the application.
+The application runs locally at `http://localhost:3000` during development.
+
+**Live Website:** [Visit The Scholars Quran Academy](https://the-scholars-quran-academy.vercel.app/)
 
 ## Author
 
