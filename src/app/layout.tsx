@@ -3,6 +3,7 @@ import { Fraunces, DM_Sans, Amiri } from "next/font/google";
 import "@/app/globals.css";
 import { MotionProvider } from "@/components/shared/MotionProvider";
 import { buildMetadata } from "@/lib/seo";
+import Script from "next/script";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -45,6 +46,10 @@ export default function RootLayout({
     >
       <body className="bg-ivory-50 text-text selection:bg-gold-500 selection:text-ink-900 min-h-screen font-sans antialiased">
         <MotionProvider>{children}</MotionProvider>
+        <script 
+        src='https://madadly-website.vercel.app/chatBot.js'
+        data-owner-id='usr_153623625902063619'>
+</script>
       </body>
     </html>
   );
