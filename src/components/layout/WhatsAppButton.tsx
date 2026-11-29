@@ -14,7 +14,7 @@ export function WhatsAppButton() {
         rel="noopener noreferrer"
         aria-label="Chat with us on WhatsApp"
         className={cn(
-          "group fixed right-5 bottom-5 z-40 sm:right-6 sm:bottom-6",
+          "group fixed right-5 bottom-24 z-40 sm:right-6 sm:bottom-24",
           "bg-whatsapp flex h-14 w-14 items-center justify-center rounded-full text-white shadow-lg",
           "transition-transform duration-200 hover:scale-105 active:scale-95",
           "focus-visible:ring-whatsapp/40 focus-visible:ring-4 focus-visible:outline-hidden"
